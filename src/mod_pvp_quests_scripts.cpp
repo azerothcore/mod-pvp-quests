@@ -4,6 +4,7 @@
 
 #include "Chat.h"
 #include "Config.h"
+#include "ObjectMgr.h"
 #include "Player.h"
 #include "ScriptMgr.h"
 
